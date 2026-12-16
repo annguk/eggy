@@ -6,6 +6,35 @@
   <title>Eggy · 1-Sec Protein Tracker & Support</title>
   <meta name="description" content="Log daily protein in 1 tap via home screen widgets and evolve Eggy across 6 DNA routes." />
   <style>
+	html {
+	  overflow-y: scroll;       /* 스크롤바를 항상 유지해 좌우 밀림 원천 차단 */
+	  scrollbar-gutter: stable; /* 모던 브라우저 스크롤바 여백 고정 */
+	}
+
+	.topbar {
+	  display: flex;
+	  flex-wrap: wrap;
+	  justify-content: space-between;
+	  align-items: center;
+	  gap: 10px;
+	  min-height: 36px;         /* 상단 바 세로 높이 고정 */
+	}
+
+	.lang-btns button {
+	  border: 1px solid var(--border);
+	  background: var(--card);
+	  color: var(--sub);
+	  height: 32px;             /* 폰트별 높이 편차 제거 */
+	  padding: 0 11px;
+	  border-radius: 10px;
+	  font-size: 12px;
+	  font-weight: 800;
+	  line-height: 1;
+	  display: inline-flex;
+	  align-items: center;
+	  justify-content: center;
+	  cursor: pointer;
+	}  
     :root {
       --bg: #FAF8F5;
       --card: #FFFFFF;
@@ -112,13 +141,13 @@
   <div class="wrap">
     <header class="topbar">
       <div class="brand">🥚 Eggy</div>
-      <nav class="lang-btns" aria-label="Language Selector">
-        <button data-l="ko" class="active" onclick="setLang('ko')">한국어</button>
-        <button data-l="en" onclick="setLang('en')">English</button>
-        <button data-l="ja" onclick="setLang('ja')">日本語</button>
-        <button data-l="es" onclick="setLang('es')">Español</button>
-        <button data-l="zh-TW" onclick="setLang('zh-TW')">繁體中文</button>
-      </nav>
+		<nav class="lang-btns" aria-label="Language Selector">
+		  <button lang="ko" data-l="ko" class="active" onclick="setLang('ko')">한국어</button>
+		  <button lang="en" data-l="en" onclick="setLang('en')">English</button>
+		  <button lang="ja" data-l="ja" onclick="setLang('ja')">日本語</button>
+		  <button lang="es" data-l="es" onclick="setLang('es')">Español</button>
+		  <button lang="zh-TW" data-l="zh-TW" onclick="setLang('zh-TW')">繁體中文</button>
+		</nav>
     </header>
 
     <!-- 1. 한국어 (ko) -->
