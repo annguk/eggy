@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eggy · Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --card: #FFFFFF;
+      --brown: #3B2314;
+      --sub: #5C4A3D;
+      --muted: #8C7A6B;
+      --accent: #E07A2E;
+      --border: #EFE6D9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'Noto Sans TC', 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--brown);
+      line-height: 1.72;
+      padding: 24px 16px 64px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand { text-decoration: none; color: var(--brown); font-size: 16px; font-weight: 900; }
+    .lang-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+    .lang-btns button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--sub);
+      padding: 6px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .lang-btns button.active {
+      background: var(--brown);
+      color: #FEF3C7;
+      border-color: var(--brown);
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 22px;
+      display: none;
+    }
+    article.show { display: block; }
+    h1 { font-size: 23px; font-weight: 900; margin-bottom: 6px; }
+    .date { font-size: 12px; color: var(--muted); font-weight: 700; margin-bottom: 20px; }
+    h2 { font-size: 15.5px; font-weight: 900; margin: 22px 0 8px; color: var(--brown); }
+    p, li { font-size: 14px; color: var(--sub); }
+    ul { padding-left: 20px; display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+    a { color: var(--accent); font-weight: 700; }
+    code {
+      background: #F5EFE6;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      color: var(--brown);
+    }
+    .notice-box {
+      background: #FFF7ED;
+      border: 1px solid #FDBA74;
+      border-radius: 12px;
+      padding: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #9A3412;
+      margin-bottom: 18px;
+    }
+    footer { text-align: center; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a id="back-link" class="brand" href="./index.html">← 🥚 Eggy</a>
+      <nav class="lang-btns" aria-label="Language Selector">
+        <button data-l="ko" class="active" onclick="setLang('ko')">한국어</button>
+        <button data-l="en" onclick="setLang('en')">English</button>
+        <button data-l="ja" onclick="setLang('ja')">日本語</button>
+        <button data-l="es" onclick="setLang('es')">Español</button>
+        <button data-l="zh-TW" onclick="setLang('zh-TW')">繁體中文</button>
+      </nav>
+    </header>
+
+    <!-- 1. 한국어 (ko) -->
+    <article data-lang-block="ko" class="show">
+      <h1>Eggy 개인정보 처리방침</h1>
+      <div class="date">시행일: 2026년 12월 16일</div>
+
+      <div class="notice-box">
+        Eggy는 회원가입 없이 동작하는 로컬 우선(Local-First) 앱입니다. 사용자가 입력한 단백질 섭취 기록, 체중, 닉네임, 프리셋 및 캐릭터 데이터는 개발자 서버로 전송·수집되지 않으며 오직 사용자 기기 내부에 저장됩니다.
+      </div>
+
+      <h2>1. 수집 및 처리하는 정보</h2>
+      <ul>
+        <li><strong>기기 내 로컬 데이터 (개발자 미수집):</strong> 체중, 일일 목표 단백질량, 섭취 로그, 트레이너 닉네임/@ID, 커스텀 프리셋, 진화 및 마이룸 기록은 사용자 기기의 로컬 SQLite 데이터베이스에만 저장됩니다.</li>
+        <li><strong>인앱 결제 및 구독 관리:</strong> 결제는 Apple App Store 및 Google Play를 통해 처리됩니다. 구독 권한 확인 및 구매 복원을 위해 RevenueCat SDK가 익명 앱 사용자 식별자와 결제 영수증 상태를 처리합니다. 개발자는 신용카드 등 결제 수단 정보에 접근하지 않습니다.</li>
+        <li><strong>선택적 클라우드 백업:</strong> 사용자가 직접 백업을 실행한 경우에 한해, iOS는 사용자의 개인 iCloud 비공개 컨테이너에, Android는 사용자의 개인 Google Drive 앱 전용 숨김 폴더(<code>drive.appdata</code>)에 JSON 백업 파일을 저장합니다. 개발자는 사용자의 클라우드 계정이나 파일에 접근할 수 없습니다.</li>
+      </ul>
+
+      <h2>2. 기기 권한 사용 안내</h2>
+      <ul>
+        <li><strong>알림(선택):</strong> 목표 섭취량 미달 시 기기 내부에서 저녁 리마인더 로컬 알림을 예약·발송하기 위해서만 사용됩니다.</li>
+        <li><strong>사진 보관함 쓰기 전용(선택):</strong> 사용자가 생성한 30일 DNA 인증 카드(PNG)를 기기 갤러리에 저장할 때만 사용되며, 기존 사진을 읽지 않습니다.</li>
+      </ul>
+
+      <h2>3. 제3자 제공 및 광고 추적</h2>
+      <p>Eggy는 제3자 광고 SDK나 크로스앱 행동 추적 도구를 포함하지 않으며, 사용자 데이터를 외부에 판매·공유하지 않습니다. 외부 통신은 결제 권한 검증(Apple, Google, RevenueCat)과 사용자가 직접 요청한 개인 클라우드 백업(iCloud, Google Drive)으로 제한됩니다.</p>
+
+      <h2>4. 데이터 보관 및 삭제 방법</h2>
+      <ul>
+        <li>기기 내 데이터는 앱의 <strong>[설정 > 모든 데이터 초기화]</strong> 또는 앱 삭제를 통해 언제든 즉시 영구 삭제할 수 있습니다.</li>
+        <li>클라우드 백업 파일은 기기의 iCloud 저장 공간 관리 또는 Google 계정 연결 앱 관리에서 사용자가 직접 삭제할 수 있습니다.</li>
+      </ul>
+
+      <h2>5. 아동의 개인정보 보호</h2>
+      <p>Eggy는 만 13세 미만 아동을 대상으로 하지 않으며, 만 13세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+      <h2>6. 방침 변경 및 문의처</h2>
+      <p>본 방침이 변경되는 경우 이 페이지를 통해 공지합니다. 개인정보 보호 관련 문의는 아래 이메일로 연락해 주세요.</p>
+      <ul>
+        <li><strong>앱 이름:</strong> Eggy</li>
+        <li><strong>문의 이메일:</strong> <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- 2. English (en) -->
+    <article data-lang-block="en">
+      <h1>Eggy Privacy Policy</h1>
+      <div class="date">Effective Date: December 16, 2026</div>
+
+      <div class="notice-box">
+        Eggy is a local-first app that requires no account registration. Your protein logs, body weight, nickname, presets, and companion progress stay strictly on your device and are never collected by any developer server.
+      </div>
+
+      <h2>1. Information We Process</h2>
+      <ul>
+        <li><strong>On-Device Local Data (Not Collected by Developer):</strong> Body weight, daily protein goals, intake logs, trainer nickname/handle, custom presets, evolution records, and room layout are stored exclusively in your device's local SQLite storage.</li>
+        <li><strong>In-App Purchases & Subscriptions:</strong> Payments are handled by Apple App Store and Google Play. We use RevenueCat with an anonymous app user ID solely to verify active entitlements and restore purchases. We never receive your payment card details.</li>
+        <li><strong>Optional Cloud Backup:</strong> Only when you explicitly trigger cloud backup, a JSON backup file is saved to your personal private iCloud container (iOS) or your personal Google Drive hidden app folder (<code>drive.appdata</code> scope on Android). The developer cannot access your cloud account or backup files.</li>
+      </ul>
+
+      <h2>2. Device Permissions</h2>
+      <ul>
+        <li><strong>Notifications (Optional):</strong> Used strictly to schedule local on-device evening reminders when daily intake is below your goal.</li>
+        <li><strong>Photo Library Add-Only (Optional):</strong> Used solely when you save your generated 30-day DNA proof card PNG to your gallery. Eggy never reads your existing photos.</li>
+      </ul>
+
+      <h2>3. Third-Party Sharing & Tracking</h2>
+      <p>Eggy contains no third-party advertising SDKs, performs no cross-app tracking, and never sells your data. External network communication is strictly limited to purchase validation (Apple, Google, RevenueCat) and user-initiated personal cloud backup (iCloud, Google Drive).</p>
+
+      <h2>4. Data Retention & Deletion</h2>
+      <ul>
+        <li>Remove all local data anytime via <strong>[Settings > Reset All Data]</strong> inside Eggy, or by uninstalling the app.</li>
+        <li>Delete optional cloud backups anytime via your iOS iCloud storage settings or Google Account connected apps settings.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Eggy is not directed to children under 13, and we do not knowingly collect personal information from children under 13.</p>
+
+      <h2>6. Changes & Contact</h2>
+      <p>We may update this Privacy Policy by posting the revised version on this page. For privacy inquiries, contact us at:</p>
+      <ul>
+        <li><strong>App Name:</strong> Eggy</li>
+        <li><strong>Contact Email:</strong> <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- 3. 日本語 (ja) -->
+    <article data-lang-block="ja">
+      <h1>Eggy プライバシーポリシー</h1>
+      <div class="date">施行日：2026年12月16日</div>
+
+      <div class="notice-box">
+        Eggyは会員登録不要のローカルファースト（端末内保存）アプリです。タンパク質摂取記録、体重、ニックネーム、プリセット、育成データは開発者のサーバーへ送信・収集されず、お客様の端末内にのみ保存されます。
+      </div>
+
+      <h2>1. 取り扱う情報</h2>
+      <ul>
+        <li><strong>端末内ローカルデータ（開発者未収集）：</strong>体重、1日の目標タンパク質量、摂取ログ、トレーナー名/@ID、カスタムプリセット、進化・マイルーム記録は端末内のSQLiteデータベースにのみ保存されます。</li>
+        <li><strong>アプリ内課金・サブスクリプション管理：</strong>決済はApple App StoreおよびGoogle Playによって処理されます。購読権限の確認および購入復元のために、RevenueCatが匿名のアプリユーザー識別子と購入ステータスを処理します。クレジットカード等の決済情報に開発者がアクセスすることはありません。</li>
+        <li><strong>任意クラウドバックアップ：</strong>お客様がバックアップを実行した場合に限り、iOSでは個人のiCloud非公開コンテナ、Androidでは個人のGoogle Driveアプリ専用非公開フォルダ（<code>drive.appdata</code>）にJSONバックアップを保存します。開発者がお客様のクラウドやファイルにアクセスすることはありません。</li>
+      </ul>
+
+      <h2>2. 端末権限の利用目的</h2>
+      <ul>
+        <li><strong>通知（任意）：</strong>目標未達時に端末ローカルで夕方のリマインダー通知を送信する目的でのみ使用します。</li>
+        <li><strong>写真ライブラリへの保存のみ（任意）：</strong>生成した30日DNA認定カード（PNG）を写真アプリに保存する際のみ使用します。既存の写真への読み取りアクセスは行いません。</li>
+      </ul>
+
+      <h2>3. 第三者提供・広告トラッキング</h2>
+      <p>Eggyは第三者広告SDKやクロスアプリ追跡ツールを含まず、お客様のデータを販売・共有しません。外部通信は課金検証（Apple、Google、RevenueCat）およびお客様自身が操作したクラウドバックアップ（iCloud、Google Drive）に限定されます。</p>
+
+      <h2>4. データの保管と削除</h2>
+      <ul>
+        <li>端末内データはアプリ内の<strong>［設定 > 全データ初期化］</strong>またはアンインストールにより、いつでも完全に削除できます。</li>
+        <li>クラウドバックアップはiOSのiCloudストレージ設定またはGoogleアカウントの連携アプリ管理からお客様ご自身で削除できます。</li>
+      </ul>
+
+      <h2>5. お子様のプライバシー</h2>
+      <p>Eggyは13歳未満のお子様を対象としておらず、13歳未満の方から意図的に個人情報を収集することはありません。</p>
+
+      <h2>6. 改定およびお問い合わせ</h2>
+      <p>本ポリシーを変更する場合は本ページにて公表します。プライバシーに関するお問い合わせは下記までご連絡ください。</p>
+      <ul>
+        <li><strong>アプリ名：</strong>Eggy</li>
+        <li><strong>連絡先メール：</strong><a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- 4. Español (es) -->
+    <article data-lang-block="es">
+      <h1>Política de Privacidad de Eggy</h1>
+      <div class="date">Fecha de vigencia: 16 de diciembre de 2026</div>
+
+      <div class="notice-box">
+        Eggy es una aplicación de almacenamiento local (local-first) que no requiere registro de cuenta. Tus registros de proteína, peso, apodo, preajustes y progreso se guardan únicamente en tu dispositivo y nunca se envían a servidores del desarrollador.
+      </div>
+
+      <h2>1. Información que procesamos</h2>
+      <ul>
+        <li><strong>Datos locales en el dispositivo (no recopilados por el desarrollador):</strong> El peso corporal, objetivo diario, registros de ingesta, apodo/@ID, alimentos preajustados y evolución se guardan exclusivamente en la base de datos local SQLite de tu dispositivo.</li>
+        <li><strong>Compras integradas y suscripciones:</strong> Los pagos son procesados por Apple App Store y Google Play. Utilizamos RevenueCat con un identificador anónimo únicamente para verificar suscripciones activas y restaurar compras. Nunca tenemos acceso a tus datos bancarios o tarjetas.</li>
+        <li><strong>Copia de seguridad opcional en la nube:</strong> Solo cuando activas manualmente la copia de seguridad, el archivo JSON se guarda en tu contenedor privado de iCloud (iOS) o en la carpeta oculta privada de Google Drive (<code>drive.appdata</code> en Android). El desarrollador no puede acceder a tu cuenta ni a tus archivos.</li>
+      </ul>
+
+      <h2>2. Permisos del dispositivo</h2>
+      <ul>
+        <li><strong>Notificaciones (Opcional):</strong> Utilizadas exclusivamente para programar recordatorios locales en el dispositivo cuando aún no alcanzas tu meta diaria.</li>
+        <li><strong>Solo escritura en galería de fotos (Opcional):</strong> Utilizado únicamente cuando decides guardar tu tarjeta PNG de 30 días en tu galería. Eggy nunca lee tus fotos existentes.</li>
+      </ul>
+
+      <h2>3. Compartición con terceros y rastreo</h2>
+      <p>Eggy no incluye SDKs de publicidad de terceros, no realiza seguimiento entre aplicaciones y nunca vende tus datos. Las comunicaciones externas se limitan estrictamente a la verificación de compras (Apple, Google, RevenueCat) y a las copias en la nube solicitadas por el usuario (iCloud, Google Drive).</p>
+
+      <h2>4. Conservación y eliminación de datos</h2>
+      <ul>
+        <li>Puedes eliminar todos los datos locales en cualquier momento desde <strong>[Ajustes > Restablecer datos]</strong> o desinstalando la aplicación.</li>
+        <li>Las copias en la nube pueden eliminarse en cualquier momento desde los ajustes de almacenamiento de iCloud o las apps conectadas de tu cuenta de Google.</li>
+      </ul>
+
+      <h2>5. Privacidad de menores</h2>
+      <p>Eggy no está dirigida a menores de 13 años y no recopilamos intencionadamente información personal de menores de 13 años.</p>
+
+      <h2>6. Cambios y contacto</h2>
+      <p>Cualquier actualización de esta política se publicará en esta misma página. Para consultas sobre privacidad, contáctanos en:</p>
+      <ul>
+        <li><strong>Aplicación:</strong> Eggy</li>
+        <li><strong>Correo electrónico:</strong> <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- 5. 繁體中文 (zh-TW) -->
+    <article data-lang-block="zh-TW">
+      <h1>Eggy 隱私權政策</h1>
+      <div class="date">生效日期：2026 年 12 月 16 日</div>
+
+      <div class="notice-box">
+        Eggy 是一款免註冊帳號的本機優先（Local-First）應用程式。您輸入的蛋白質紀錄、體重、暱稱、自訂清單與角色進度皆僅儲存於您的個人裝置中，絕不會傳送或收集至開發者伺服器。
+      </div>
+
+      <h2>1. 資訊處理範圍</h2>
+      <ul>
+        <li><strong>裝置本機資料（開發者不收集）：</strong>體重、每日目標克數、攝取紀錄、訓練師暱稱/@ID、自訂食物清單、進化紀錄與我的房間配置均僅存於裝置本機的 SQLite 資料庫。</li>
+        <li><strong>應用程式內購買與訂閱管理：</strong>付款由 Apple App Store 與 Google Play 直接處理。我們僅透過 RevenueCat 使用匿名應用程式識別碼驗證訂閱權限與還原購買，開發者無法存取您的信用卡或付款資訊。</li>
+        <li><strong>選擇性雲端備份：</strong>僅在您主動啟用備份時，JSON 備份檔會儲存至您個人的 iCloud 私人容器（iOS）或個人 Google Drive 隱藏專用資料夾（Android 之 <code>drive.appdata</code> 權限）。開發者無法檢視或存取您的雲端帳號與備份檔案。</li>
+      </ul>
+
+      <h2>2. 裝置權限說明</h2>
+      <ul>
+        <li><strong>通知（選擇性）：</strong>僅用於每日攝取量未達目標時，於本機排程發送傍晚提醒。</li>
+        <li><strong>僅限寫入相簿（選擇性）：</strong>僅於您選擇將 30 天 DNA 認證卡（PNG）儲存至相簿時使用，Eggy 絕不會讀取您現有的照片。</li>
+      </ul>
+
+      <h2>3. 第三方分享與廣告追蹤</h2>
+      <p>Eggy 不含任何第三方廣告 SDK，不進行跨應用程式追蹤，也絕不出售使用者資料。對外連線僅限於購買驗證（Apple、Google、RevenueCat）與由您主動觸發的個人雲端備份（iCloud、Google Drive）。</p>
+
+      <h2>4. 資料保存與刪除方式</h2>
+      <ul>
+        <li>您可隨時透過 App 內的<strong>［設定 > 重設所有資料］</strong>或直接解除安裝 App，立即永久刪除裝置內的所有紀錄。</li>
+        <li>雲端備份檔案可隨時透過 iOS 的 iCloud 儲存空間管理或 Google 帳戶的已連結應用程式設定手動刪除。</li>
+      </ul>
+
+      <h2>5. 兒童隱私保護</h2>
+      <p>Eggy 並非針對 13 歲以下兒童設計，我們亦不會刻意收集 13 歲以下兒童的個人資訊。</p>
+
+      <h2>6. 政策修訂與聯絡方式</h2>
+      <p>若本政策有所修訂，將於本頁面公告更新版本。如有任何隱私相關問題，請透過以下電子郵件聯繫：</p>
+      <ul>
+        <li><strong>應用程式名稱：</strong>Eggy</li>
+        <li><strong>聯絡信箱：</strong><a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <footer>© 2026 Eggy · koreablaster@gmail.com</footer>
+  </div>
+
+  <script>
+    const SUPPORTED = ['ko', 'en', 'ja', 'es', 'zh-TW'];
+
+    function detectLang() {
+      const q = new URLSearchParams(location.search).get('lang');
+      if (q && SUPPORTED.includes(q)) return q;
+      const nav = (navigator.language || 'en').toLowerCase();
+      if (nav.startsWith('ko')) return 'ko';
+      if (nav.startsWith('ja')) return 'ja';
+      if (nav.startsWith('es')) return 'es';
+      if (nav.startsWith('zh-tw') || nav.startsWith('zh-hk') || nav.includes('hant')) return 'zh-TW';
+      return 'en';
+    }
+
+    function setLang(lang) {
+      if (!SUPPORTED.includes(lang)) lang = 'en';
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang-block]').forEach((el) => {
+        el.classList.toggle('show', el.dataset.langBlock === lang);
+      });
+      document.querySelectorAll('.lang-btns button').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.l === lang);
+      });
+      document.getElementById('back-link').href = './index.html?lang=' + encodeURIComponent(lang);
+    }
+
+    setLang(detectLang());
+  </script>
+</body>
+</html>
