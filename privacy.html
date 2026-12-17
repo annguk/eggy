@@ -84,7 +84,10 @@
 <body>
   <div class="wrap">
     <header class="topbar">
-      <a id="back-link" class="brand" href="./index.html">← 🥚 Eggy</a>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <a id="back-link" class="brand" href="./index.html">← 🥚 Eggy</a>
+        <a id="terms-link" style="font-size:13px;text-decoration:none;color:var(--sub);" href="./terms.html">Terms</a>
+      </div>
       <nav class="lang-btns" aria-label="Language Selector">
         <button data-l="ko" class="active" onclick="setLang('ko')">한국어</button>
         <button data-l="en" onclick="setLang('en')">English</button>
@@ -97,7 +100,7 @@
     <!-- 1. 한국어 (ko) -->
     <article data-lang-block="ko" class="show">
       <h1>Eggy 개인정보 처리방침</h1>
-      <div class="date">시행일: 2026년 12월 16일</div>
+      <div class="date">시행일: 2026년 12월 17일 · 앱 식별자: com.annguk.eggy</div>
 
       <div class="notice-box">
         Eggy는 회원가입 없이 동작하는 로컬 우선(Local-First) 앱입니다. 사용자가 입력한 단백질 섭취 기록, 체중, 닉네임, 프리셋 및 캐릭터 데이터는 개발자 서버로 전송·수집되지 않으며 오직 사용자 기기 내부에 저장됩니다.
@@ -107,6 +110,7 @@
       <ul>
         <li><strong>기기 내 로컬 데이터 (개발자 미수집):</strong> 체중, 일일 목표 단백질량, 섭취 로그, 트레이너 닉네임/@ID, 커스텀 프리셋, 진화 및 마이룸 기록은 사용자 기기의 로컬 SQLite 데이터베이스에만 저장됩니다.</li>
         <li><strong>인앱 결제 및 구독 관리:</strong> 결제는 Apple App Store 및 Google Play를 통해 처리됩니다. 구독 권한 확인 및 구매 복원을 위해 RevenueCat SDK가 익명 앱 사용자 식별자와 결제 영수증 상태를 처리합니다. 개발자는 신용카드 등 결제 수단 정보에 접근하지 않습니다.</li>
+        <li><strong>오류·크래시 진단 (Sentry):</strong> 앱 안정성 개선을 위해 Sentry(Functional Software, Inc.)를 사용합니다. 개인식별정보 수집을 비활성화(<code>sendDefaultPii: false</code>)한 상태로 익명 오류 스택 트레이스, 성능 트레이스 및 기본 기기·OS·앱 버전 메타데이터만 전송되며, 단백질 섭취 기록·체중·닉네임 등 개인 건강/프로필 데이터는 전송되지 않습니다.</li>
         <li><strong>선택적 클라우드 백업:</strong> 사용자가 직접 백업을 실행한 경우에 한해, iOS는 사용자의 개인 iCloud 비공개 컨테이너에, Android는 사용자의 개인 Google Drive 앱 전용 숨김 폴더(<code>drive.appdata</code>)에 JSON 백업 파일을 저장합니다. 개발자는 사용자의 클라우드 계정이나 파일에 접근할 수 없습니다.</li>
       </ul>
 
@@ -117,7 +121,7 @@
       </ul>
 
       <h2>3. 제3자 제공 및 광고 추적</h2>
-      <p>Eggy는 제3자 광고 SDK나 크로스앱 행동 추적 도구를 포함하지 않으며, 사용자 데이터를 외부에 판매·공유하지 않습니다. 외부 통신은 결제 권한 검증(Apple, Google, RevenueCat)과 사용자가 직접 요청한 개인 클라우드 백업(iCloud, Google Drive)으로 제한됩니다.</p>
+      <p>Eggy는 제3자 광고 SDK나 크로스앱 행동 추적 도구를 포함하지 않으며, 사용자 데이터를 외부에 판매·공유하지 않습니다. 외부 통신은 결제 권한 검증(Apple, Google, RevenueCat), 익명 오류·크래시 진단(Sentry), 그리고 사용자가 직접 요청한 개인 클라우드 백업(iCloud, Google Drive)으로 제한됩니다.</p>
 
       <h2>4. 데이터 보관 및 삭제 방법</h2>
       <ul>
@@ -139,7 +143,7 @@
     <!-- 2. English (en) -->
     <article data-lang-block="en">
       <h1>Eggy Privacy Policy</h1>
-      <div class="date">Effective Date: December 16, 2026</div>
+      <div class="date">Effective Date: December 17, 2026 · App ID: com.annguk.eggy</div>
 
       <div class="notice-box">
         Eggy is a local-first app that requires no account registration. Your protein logs, body weight, nickname, presets, and companion progress stay strictly on your device and are never collected by any developer server.
@@ -149,6 +153,7 @@
       <ul>
         <li><strong>On-Device Local Data (Not Collected by Developer):</strong> Body weight, daily protein goals, intake logs, trainer nickname/handle, custom presets, evolution records, and room layout are stored exclusively in your device's local SQLite storage.</li>
         <li><strong>In-App Purchases & Subscriptions:</strong> Payments are handled by Apple App Store and Google Play. We use RevenueCat with an anonymous app user ID solely to verify active entitlements and restore purchases. We never receive your payment card details.</li>
+        <li><strong>Crash & Error Diagnostics (Sentry):</strong> We use Sentry (Functional Software, Inc.) strictly to improve app stability. With PII collection disabled (<code>sendDefaultPii: false</code>), only anonymous crash logs, error stack traces, performance traces, and basic device/OS/app version metadata are transmitted; your protein logs, body weight, and nickname are never sent.</li>
         <li><strong>Optional Cloud Backup:</strong> Only when you explicitly trigger cloud backup, a JSON backup file is saved to your personal private iCloud container (iOS) or your personal Google Drive hidden app folder (<code>drive.appdata</code> scope on Android). The developer cannot access your cloud account or backup files.</li>
       </ul>
 
@@ -159,7 +164,7 @@
       </ul>
 
       <h2>3. Third-Party Sharing & Tracking</h2>
-      <p>Eggy contains no third-party advertising SDKs, performs no cross-app tracking, and never sells your data. External network communication is strictly limited to purchase validation (Apple, Google, RevenueCat) and user-initiated personal cloud backup (iCloud, Google Drive).</p>
+      <p>Eggy contains no third-party advertising SDKs, performs no cross-app tracking, and never sells your data. External network communication is strictly limited to purchase validation (Apple, Google, RevenueCat), anonymous crash/error diagnostics (Sentry), and user-initiated personal cloud backup (iCloud, Google Drive).</p>
 
       <h2>4. Data Retention & Deletion</h2>
       <ul>
@@ -181,7 +186,7 @@
     <!-- 3. 日本語 (ja) -->
     <article data-lang-block="ja">
       <h1>Eggy プライバシーポリシー</h1>
-      <div class="date">施行日：2026年12月16日</div>
+      <div class="date">施行日：2026年12月17日 · アプリID：com.annguk.eggy</div>
 
       <div class="notice-box">
         Eggyは会員登録不要のローカルファースト（端末内保存）アプリです。タンパク質摂取記録、体重、ニックネーム、プリセット、育成データは開発者のサーバーへ送信・収集されず、お客様の端末内にのみ保存されます。
@@ -191,6 +196,7 @@
       <ul>
         <li><strong>端末内ローカルデータ（開発者未収集）：</strong>体重、1日の目標タンパク質量、摂取ログ、トレーナー名/@ID、カスタムプリセット、進化・マイルーム記録は端末内のSQLiteデータベースにのみ保存されます。</li>
         <li><strong>アプリ内課金・サブスクリプション管理：</strong>決済はApple App StoreおよびGoogle Playによって処理されます。購読権限の確認および購入復元のために、RevenueCatが匿名のアプリユーザー識別子と購入ステータスを処理します。クレジットカード等の決済情報に開発者がアクセスすることはありません。</li>
+        <li><strong>エラー・クラッシュ診断（Sentry）：</strong>アプリの安定性向上のため、Sentry（Functional Software, Inc.）を利用しています。個人識別情報の収集を無効化（<code>sendDefaultPii: false</code>）した上で、匿名のクラッシュログ、エラースタックトレース、パフォーマンストレースおよび端末・OS・アプリバージョンの基本メタデータのみを送信し、タンパク質記録・体重・ニックネーム等は送信しません。</li>
         <li><strong>任意クラウドバックアップ：</strong>お客様がバックアップを実行した場合に限り、iOSでは個人のiCloud非公開コンテナ、Androidでは個人のGoogle Driveアプリ専用非公開フォルダ（<code>drive.appdata</code>）にJSONバックアップを保存します。開発者がお客様のクラウドやファイルにアクセスすることはありません。</li>
       </ul>
 
@@ -201,7 +207,7 @@
       </ul>
 
       <h2>3. 第三者提供・広告トラッキング</h2>
-      <p>Eggyは第三者広告SDKやクロスアプリ追跡ツールを含まず、お客様のデータを販売・共有しません。外部通信は課金検証（Apple、Google、RevenueCat）およびお客様自身が操作したクラウドバックアップ（iCloud、Google Drive）に限定されます。</p>
+      <p>Eggyは第三者広告SDKやクロスアプリ追跡ツールを含まず、お客様のデータを販売・共有しません。外部通信は課金検証（Apple、Google、RevenueCat）、匿名のエラー・クラッシュ診断（Sentry）、およびお客様自身が操作したクラウドバックアップ（iCloud、Google Drive）に限定されます。</p>
 
       <h2>4. データの保管と削除</h2>
       <ul>
@@ -223,7 +229,7 @@
     <!-- 4. Español (es) -->
     <article data-lang-block="es">
       <h1>Política de Privacidad de Eggy</h1>
-      <div class="date">Fecha de vigencia: 16 de diciembre de 2026</div>
+      <div class="date">Fecha de vigencia: 17 de diciembre de 2026 · ID de app: com.annguk.eggy</div>
 
       <div class="notice-box">
         Eggy es una aplicación de almacenamiento local (local-first) que no requiere registro de cuenta. Tus registros de proteína, peso, apodo, preajustes y progreso se guardan únicamente en tu dispositivo y nunca se envían a servidores del desarrollador.
@@ -233,6 +239,7 @@
       <ul>
         <li><strong>Datos locales en el dispositivo (no recopilados por el desarrollador):</strong> El peso corporal, objetivo diario, registros de ingesta, apodo/@ID, alimentos preajustados y evolución se guardan exclusivamente en la base de datos local SQLite de tu dispositivo.</li>
         <li><strong>Compras integradas y suscripciones:</strong> Los pagos son procesados por Apple App Store y Google Play. Utilizamos RevenueCat con un identificador anónimo únicamente para verificar suscripciones activas y restaurar compras. Nunca tenemos acceso a tus datos bancarios o tarjetas.</li>
+        <li><strong>Diagnóstico de fallos y errores (Sentry):</strong> Utilizamos Sentry (Functional Software, Inc.) únicamente para mejorar la estabilidad de la aplicación. Con la recopilación de datos personales desactivada (<code>sendDefaultPii: false</code>), solo se envían registros de fallos anónimos, trazas de error, trazas de rendimiento y metadatos básicos de dispositivo/SO/versión; nunca se envían tus registros de proteína, peso ni apodo.</li>
         <li><strong>Copia de seguridad opcional en la nube:</strong> Solo cuando activas manualmente la copia de seguridad, el archivo JSON se guarda en tu contenedor privado de iCloud (iOS) o en la carpeta oculta privada de Google Drive (<code>drive.appdata</code> en Android). El desarrollador no puede acceder a tu cuenta ni a tus archivos.</li>
       </ul>
 
@@ -243,7 +250,7 @@
       </ul>
 
       <h2>3. Compartición con terceros y rastreo</h2>
-      <p>Eggy no incluye SDKs de publicidad de terceros, no realiza seguimiento entre aplicaciones y nunca vende tus datos. Las comunicaciones externas se limitan estrictamente a la verificación de compras (Apple, Google, RevenueCat) y a las copias en la nube solicitadas por el usuario (iCloud, Google Drive).</p>
+      <p>Eggy no incluye SDKs de publicidad de terceros, no realiza seguimiento entre aplicaciones y nunca vende tus datos. Las comunicaciones externas se limitan estrictamente a la verificación de compras (Apple, Google, RevenueCat), diagnóstico anónimo de errores (Sentry) y copias en la nube solicitadas por el usuario (iCloud, Google Drive).</p>
 
       <h2>4. Conservación y eliminación de datos</h2>
       <ul>
@@ -265,7 +272,7 @@
     <!-- 5. 繁體中文 (zh-TW) -->
     <article data-lang-block="zh-TW">
       <h1>Eggy 隱私權政策</h1>
-      <div class="date">生效日期：2026 年 12 月 16 日</div>
+      <div class="date">生效日期：2026 年 12 月 17 日 · 應用程式 ID：com.annguk.eggy</div>
 
       <div class="notice-box">
         Eggy 是一款免註冊帳號的本機優先（Local-First）應用程式。您輸入的蛋白質紀錄、體重、暱稱、自訂清單與角色進度皆僅儲存於您的個人裝置中，絕不會傳送或收集至開發者伺服器。
@@ -275,6 +282,7 @@
       <ul>
         <li><strong>裝置本機資料（開發者不收集）：</strong>體重、每日目標克數、攝取紀錄、訓練師暱稱/@ID、自訂食物清單、進化紀錄與我的房間配置均僅存於裝置本機的 SQLite 資料庫。</li>
         <li><strong>應用程式內購買與訂閱管理：</strong>付款由 Apple App Store 與 Google Play 直接處理。我們僅透過 RevenueCat 使用匿名應用程式識別碼驗證訂閱權限與還原購買，開發者無法存取您的信用卡或付款資訊。</li>
+        <li><strong>當機與錯誤診斷（Sentry）：</strong>為提升應用程式穩定性，我們使用 Sentry（Functional Software, Inc.）。在停用個人識別資訊收集（<code>sendDefaultPii: false</code>）的前提下，僅會傳送匿名的當機紀錄、錯誤堆疊追蹤、效能追蹤與基本裝置/系統/版本資訊；絕不會傳送您的蛋白質攝取紀錄、體重或暱稱。</li>
         <li><strong>選擇性雲端備份：</strong>僅在您主動啟用備份時，JSON 備份檔會儲存至您個人的 iCloud 私人容器（iOS）或個人 Google Drive 隱藏專用資料夾（Android 之 <code>drive.appdata</code> 權限）。開發者無法檢視或存取您的雲端帳號與備份檔案。</li>
       </ul>
 
@@ -285,7 +293,7 @@
       </ul>
 
       <h2>3. 第三方分享與廣告追蹤</h2>
-      <p>Eggy 不含任何第三方廣告 SDK，不進行跨應用程式追蹤，也絕不出售使用者資料。對外連線僅限於購買驗證（Apple、Google、RevenueCat）與由您主動觸發的個人雲端備份（iCloud、Google Drive）。</p>
+      <p>Eggy 不含任何第三方廣告 SDK，不進行跨應用程式追蹤，也絕不出售使用者資料。對外連線僅限於購買驗證（Apple、Google、RevenueCat）、匿名當機與錯誤診斷（Sentry），以及由您主動觸發的個人雲端備份（iCloud、Google Drive）。</p>
 
       <h2>4. 資料保存與刪除方式</h2>
       <ul>
@@ -309,21 +317,37 @@
 
   <script>
     const SUPPORTED = ['ko', 'en', 'ja', 'es', 'zh-TW'];
+    const TERMS_LABELS = {
+      ko: '이용약관',
+      en: 'Terms of Use',
+      ja: '利用規約',
+      es: 'Términos',
+      'zh-TW': '使用條款',
+    };
+
+    function normalizeLang(raw) {
+      if (!raw) return null;
+      const v = String(raw).trim().toLowerCase();
+      if (!v) return null;
+      if (v === 'ko' || v.startsWith('ko-')) return 'ko';
+      if (v === 'ja' || v.startsWith('ja-')) return 'ja';
+      if (v === 'es' || v.startsWith('es-')) return 'es';
+      if (v === 'zh-tw' || v === 'zh-hant' || v.startsWith('zh-hant') || v.startsWith('zh-hk') || v.startsWith('zh-mo') || v.startsWith('zh')) {
+        return 'zh-TW';
+      }
+      if (v === 'en' || v.startsWith('en-')) return 'en';
+      return null;
+    }
 
     function detectLang() {
-      const q = new URLSearchParams(location.search).get('lang');
-      if (q && SUPPORTED.includes(q)) return q;
-      const nav = (navigator.language || 'en').toLowerCase();
-      if (nav.startsWith('ko')) return 'ko';
-      if (nav.startsWith('ja')) return 'ja';
-      if (nav.startsWith('es')) return 'es';
-      if (nav.startsWith('zh-tw') || nav.startsWith('zh-hk') || nav.includes('hant')) return 'zh-TW';
-      return 'en';
+      const q = normalizeLang(new URLSearchParams(location.search).get('lang'));
+      if (q) return q;
+      return normalizeLang(navigator.language) || 'en';
     }
 
     function setLang(lang) {
       if (!SUPPORTED.includes(lang)) lang = 'en';
-      document.documentElement.lang = lang;
+      document.documentElement.lang = lang === 'zh-TW' ? 'zh-Hant' : lang;
       document.querySelectorAll('[data-lang-block]').forEach((el) => {
         el.classList.toggle('show', el.dataset.langBlock === lang);
       });
@@ -331,6 +355,9 @@
         btn.classList.toggle('active', btn.dataset.l === lang);
       });
       document.getElementById('back-link').href = './index.html?lang=' + encodeURIComponent(lang);
+      const termsLink = document.getElementById('terms-link');
+      termsLink.href = './terms.html?lang=' + encodeURIComponent(lang);
+      termsLink.textContent = TERMS_LABELS[lang] || TERMS_LABELS.en;
     }
 
     setLang(detectLang());
