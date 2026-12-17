@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF8F5" />
+  <title>Eggy — Terms of Use (EULA)</title>
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-soft: #FFF7ED;
+      --border: #EFE6D9;
+      --text-strong: #2B1B12;
+      --text: #3B2314;
+      --text-muted: #6E4F3A;
+      --accent: #E07A2E;
+      --accent-dark: #C2410C;
+      --radius: 18px;
+      --shadow: 0 6px 24px rgba(59, 35, 20, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', 'Hiragino Sans', 'Noto Sans TC', 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 14px 18px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--text-strong);
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 17px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 4px 2px;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-dark);
+      text-decoration: underline;
+    }
+
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--text-strong);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 24px 18px 56px;
+    }
+
+    .lang-section {
+      display: none;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    .doc-hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .doc-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      background: var(--surface-soft);
+      border: 1px solid #FDE2C8;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+
+    .doc-hero h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.28;
+      color: var(--text-strong);
+      letter-spacing: -0.02em;
+    }
+
+    .doc-meta {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .doc-lead {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      line-height: 1.4;
+      color: var(--text-strong);
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid #FDE2C8;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    .site-footer {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .meta-pill {
+      display: none;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .meta-pill.visible {
+      display: inline-block;
+    }
+
+    @media (max-width: 520px) {
+      .doc-hero,
+      .card {
+        padding: 18px 16px;
+      }
+
+      .doc-hero h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+  <noscript>
+    <style>
+      .lang-section {
+        display: block !important;
+        margin-bottom: 36px;
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand" id="nav-home-brand" href="./index.html">
+          <span class="brand-badge" aria-hidden="true">🥚</span>
+          <span>Eggy</span>
+        </a>
+        <nav class="nav-links" aria-label="Legal navigation">
+          <a id="nav-home-link" href="./index.html">Home</a>
+          <a id="nav-privacy-link" href="./privacy.html">Privacy Policy</a>
+        </nav>
+      </div>
+      <div class="lang-bar" role="group" aria-label="Language selection">
+        <button type="button" class="lang-btn" data-lang-btn="ko" aria-pressed="false">한국어</button>
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang-btn="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="false">Español</button>
+        <button type="button" class="lang-btn" data-lang-btn="zh-TW" aria-pressed="false">繁體中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== KOREAN ==================== -->
+    <article class="lang-section" data-lang="ko" lang="ko">
+      <section class="doc-hero">
+        <span class="doc-pill">Eggy 이용약관 (EULA)</span>
+        <h1>Eggy 서비스 이용약관</h1>
+        <p class="doc-meta">시행일: 2026년 12월 17일 · 앱 식별자: com.annguk.eggy</p>
+        <p class="doc-lead">
+          본 약관은 단백질 섭취 습관 트래커 및 동반자 캐릭터 앱 <strong>Eggy</strong>(이하 “앱”)와 관련 서비스 이용에 관한 조건을 규정합니다. 앱을 설치하거나 이용함으로써 본 약관에 동의하게 됩니다.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. 약관의 동의 및 서비스 개요</h2>
+        <p>Eggy는 사용자가 일상적인 단백질 섭취량을 간편하게 기록하고, 섭취 패턴에 따라 변화하는 Eggy 캐릭터·마이룸·DNA 도감을 관리할 수 있도록 돕는 개인 습관 형성 서비스입니다.</p>
+        <p>본 약관에 동의하지 않으실 경우 앱의 이용을 중단하고 기기에서 앱을 삭제하시기 바랍니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. 건강 및 영양 정보 면책</h2>
+        <p>앱에서 제공하는 일일 권장 단백질 목표량, 프리셋 영양 수치, 진화 진행도 및 통계는 일반적인 습관 관리를 위한 <strong>참고용 추정치</strong>입니다.</p>
+        <p>Eggy는 의학적 진단, 치료, 처방 또는 전문 영양 상담을 제공하지 않습니다. 특정 질환(신장 질환, 대사 질환 등)이 있거나 임신·수유 중이거나 식이 제한이 필요한 경우 반드시 의사 또는 공인 영양사 등 전문가와 상담하시기 바랍니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Eggy Pro 구독, 평생권, 자동 갱신 및 환불</h2>
+        <p>Eggy는 기본 무료 기능 외에 유료 멤버십인 <strong>Eggy Pro</strong>(월간 구독, 연간 구독, 평생권)를 제공할 수 있으며, 결제는 Apple App Store 또는 Google Play 스토어(RevenueCat 결제 인프라 연동)를 통해 처리됩니다.</p>
+        <ul>
+          <li><strong>청구 및 자동 갱신:</strong> 구독 결제는 구매 확정 시 사용자의 스토어 계정에 청구됩니다. 월간·연간 구독은 현재 구독 기간이 종료되기 최소 <strong>24시간 전</strong>에 해지하지 않으면 동일한 조건으로 자동 갱신됩니다.</li>
+          <li><strong>구독 관리 및 해지:</strong> 기기의 스토어 계정 설정(Apple App Store 구독 관리 또는 Google Play 정기 결제 메뉴)에서 언제든지 구독을 확인하거나 해지할 수 있습니다. <strong>앱을 기기에서 삭제하더라도 구독은 자동으로 해지되지 않습니다.</strong></li>
+          <li><strong>무료 체험:</strong> 무료 체험 기간이 제공되는 경우, 유료 구독을 구매하면 미사용 무료 체험 기간은 소멸될 수 있습니다.</li>
+          <li><strong>환불 및 구매 복원:</strong> 모든 결제와 환불은 각 플랫폼(Apple / Google Play)의 환불 정책을 따르며 개발자가 직접 환불을 처리하지 않습니다. 기기를 변경하거나 앱을 재설치한 경우 앱 내 설정 또는 결제 화면의 <strong>‘구매 복원’</strong> 기능을 통해 기존 구매 권한을 복원할 수 있습니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. 로컬 데이터 저장 및 선택적 클라우드 백업</h2>
+        <p>Eggy는 별도의 회원가입이나 중앙 서버 계정을 요구하지 않으며, 섭취 기록과 캐릭터 데이터는 기본적으로 사용자 기기 내부의 로컬 SQLite 데이터베이스에 저장됩니다.</p>
+        <ul>
+          <li><strong>선택적 백업 기능:</strong> 사용자는 앱 내 설정에서 Android Google Drive(비공개 AppData 영역), iOS iCloud, 또는 JSON/CSV 파일 내보내기를 통해 데이터를 직접 백업할 수 있습니다.</li>
+          <li><strong>백업 및 복원 책임:</strong> 앱 삭제, 기기 분실 또는 초기화 시 로컬 데이터는 복구할 수 없으므로 백업 관리는 사용자의 책임입니다. 백업 파일로부터 복원을 실행하면 현재 기기의 로컬 데이터가 백업 데이터로 덮어씌워집니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. 사용권 및 허용되는 이용</h2>
+        <p>개발자는 사용자에게 개인적·비상업적 목적에 한하여 앱을 설치하고 이용할 수 있는 비독점적·양도 불가능한 사용권을 부여합니다.</p>
+        <ul>
+          <li>사용자는 앱 내에서 생성한 자신의 DNA 인증 카드를 개인 소셜 미디어 등에 공유할 수 있습니다.</li>
+          <li>앱의 바이너리 또는 리소스를 역설계(리버스 엔지니어링), 디컴파일, 수정하거나, Pro 결제/권한 검증 로직을 우회·변조하는 행위, 캐릭터 일러스트·에셋·코드를 무단 복제·재배포·상업적으로 이용하는 행위는 금지됩니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. 지식재산권</h2>
+        <p>Eggy의 명칭, 로고, 캐릭터 디자인, 일러스트레이션, UI 구성, 소스 코드 및 관련 문서에 대한 모든 저작권, 상표권 및 기타 지식재산권은 개발자(Annguk) 또는 정당한 권리자에게 귀속됩니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. 서비스 변경 및 책임의 제한</h2>
+        <p>앱은 “있는 그대로(AS IS)” 및 “이용 가능한 상태(AS AVAILABLE)”로 제공됩니다. 개발자는 서비스 품질 향상, 보안 유지 또는 운영상의 필요에 따라 앱의 일부 기능, 프리셋, 캐릭터 콘텐츠 또는 요금 구성을 수정·중단할 수 있습니다.</p>
+        <p>관련 법령이 허용하는 최대 범위 내에서, 개발자는 앱 이용 또는 이용 불가, 데이터 손실, 기기 오류로 인해 발생한 간접적·부수적·결과적 손해에 대해 책임을 지지 않습니다. 단, 관련 소비자 보호 법령상 배제할 수 없는 책임은 해당 법령이 정한 바에 따릅니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>8. 약관의 변경</h2>
+        <p>개발자는 관련 법령이나 서비스 정책 변경에 따라 본 약관을 개정할 수 있습니다. 개정 시 본 페이지의 시행일을 갱신하여 게시하며, 약관 변경 후에도 앱을 계속 이용하는 경우 개정된 약관에 동의한 것으로 봅니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>9. 개인정보처리방침 및 문의</h2>
+        <p>개인정보의 처리에 관한 자세한 내용은 <a class="privacy-inline-link" href="./privacy.html?lang=ko">개인정보처리방침</a>을 확인하시기 바랍니다.</p>
+        <p class="callout">약관, 결제 복원 또는 앱 이용과 관련한 문의: <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></p>
+      </section>
+    </article>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <article class="lang-section active" data-lang="en" lang="en">
+      <section class="doc-hero">
+        <span class="doc-pill">Eggy Terms of Use (EULA)</span>
+        <h1>Terms of Use</h1>
+        <p class="doc-meta">Effective Date: December 17, 2026 · App ID: com.annguk.eggy</p>
+        <p class="doc-lead">
+          These Terms of Use (“Terms”) govern your use of the <strong>Eggy</strong> protein habit tracker application and related services (“App”). By installing or using the App, you agree to be bound by these Terms.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. Acceptance of Terms &amp; Service Overview</h2>
+        <p>Eggy is a personal habit-building companion app that helps you log daily protein intake and nurture your Eggy companion, My Room, and DNA collection.</p>
+        <p>If you do not agree to these Terms, please discontinue use and uninstall the App from your device.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Health &amp; Nutrition Disclaimer</h2>
+        <p>Recommended daily protein targets, food preset values, evolution metrics, and statistics shown in the App are <strong>informational estimates</strong> intended only to support general habit tracking.</p>
+        <p>Eggy does not provide medical advice, diagnosis, treatment, or professional nutrition counseling. Consult a qualified healthcare provider or registered dietitian if you have medical conditions, dietary restrictions, or specific health needs.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Eggy Pro Subscriptions, Lifetime Purchase, Auto-Renewal &amp; Refunds</h2>
+        <p>In addition to free features, Eggy offers optional paid access to <strong>Eggy Pro</strong> (Monthly subscription, Annual subscription, and Lifetime non-consumable purchase) processed through the Apple App Store or Google Play Store via RevenueCat.</p>
+        <ul>
+          <li><strong>Billing &amp; Auto-Renewal:</strong> Payment is charged to your store account upon purchase confirmation. Monthly and Annual subscriptions automatically renew unless canceled at least <strong>24 hours</strong> before the end of the current billing period.</li>
+          <li><strong>Managing &amp; Canceling:</strong> You can manage or cancel your subscription anytime in your Apple App Store or Google Play account settings. <strong>Deleting the App from your device does not cancel an active subscription.</strong></li>
+          <li><strong>Free Trials:</strong> Where a free trial is offered, any unused portion may be forfeited when you purchase a paid subscription.</li>
+          <li><strong>Refunds &amp; Restore Purchases:</strong> Refunds are handled solely by Apple or Google Play under their respective store policies. When switching devices or reinstalling the App, use the in-app <strong>Restore Purchases</strong> button in Settings or the Paywall screen to restore your active Pro entitlement.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Local Data Storage &amp; Optional Cloud Backup</h2>
+        <p>Eggy does not require a central user account. Your intake logs, settings, and companion records are stored primarily on your device in a local SQLite database.</p>
+        <ul>
+          <li><strong>Optional Backups:</strong> You may optionally back up your data via Google Drive (hidden AppData folder on Android), iCloud (on iOS), or local JSON/CSV file exports.</li>
+          <li><strong>User Responsibility &amp; Overwrite Behavior:</strong> You are responsible for maintaining backups prior to uninstalling the App or resetting your device. Restoring from a backup file overwrites existing local data on your device.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. License &amp; Acceptable Use</h2>
+        <p>We grant you a limited, non-exclusive, non-transferable, revocable license to download and use the App for personal, non-commercial purposes.</p>
+        <ul>
+          <li>You are welcome to share your generated Eggy DNA certificate cards for personal, non-commercial sharing.</li>
+          <li>You may not reverse engineer, decompile, or modify the App, bypass subscription or entitlement checks, or copy, resell, or redistribute Eggy artwork, characters, assets, or source code.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Intellectual Property</h2>
+        <p>All rights, title, and interest in and to Eggy—including its name, trademarks, characters, illustrations, user interface, and software code—belong to the developer (Annguk) or its licensors.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Service Changes &amp; Limitation of Liability</h2>
+        <p>The App is provided on an “AS IS” and “AS AVAILABLE” basis. We may update, modify, or discontinue features, presets, or pricing plans over time.</p>
+        <p>To the maximum extent permitted by applicable law, the developer shall not be liable for any indirect, incidental, special, consequential, or data-loss damages arising out of or related to your use of the App. Nothing in these Terms limits liability that cannot be excluded under applicable consumer law.</p>
+      </section>
+
+      <section class="card">
+        <h2>8. Changes to These Terms</h2>
+        <p>We may update these Terms from time to time. Any updates will be reflected by revising the Effective Date at the top of this page. Continued use of the App after changes take effect constitutes your acceptance of the revised Terms.</p>
+      </section>
+
+      <section class="card">
+        <h2>9. Privacy Policy &amp; Contact</h2>
+        <p>Please review our <a class="privacy-inline-link" href="./privacy.html?lang=en">Privacy Policy</a> to understand how data is handled within the App.</p>
+        <p class="callout">Questions about these Terms or Eggy Pro support: <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></p>
+      </section>
+    </article>
+
+    <!-- ==================== JAPANESE ==================== -->
+    <article class="lang-section" data-lang="ja" lang="ja">
+      <section class="doc-hero">
+        <span class="doc-pill">Eggy 利用規約 (EULA)</span>
+        <h1>Eggy 利用規約</h1>
+        <p class="doc-meta">施行日: 2026年12月17日 · アプリID: com.annguk.eggy</p>
+        <p class="doc-lead">
+          本利用規約（以下「本規約」）は、タンパク質習慣トラッカーおよびパートナーアプリ <strong>Eggy</strong>（以下「本アプリ」）のご利用条件を定めるものです。本アプリをインストールまたは利用することにより、本規約に同意したものとみなされます。
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. 本規約への同意とサービス概要</h2>
+        <p>Eggyは、毎日のタンパク質摂取量を簡単に記録し、パートナーキャラクター・マイルーム・DNA図鑑を育てながら健康習慣を続けるためのアプリです。</p>
+        <p>本規約に同意されない場合は、本アプリの利用を中止し、端末からアンインストールしてください。</p>
+      </section>
+
+      <section class="card">
+        <h2>2. 健康・栄養情報に関する免責事項</h2>
+        <p>本アプリに表示される1日の推奨タンパク質目標量、プリセット数値、進化データおよび統計情報は、一般的な習慣管理のための<strong>参考値</strong>です。</p>
+        <p>本アプリは医療行為、診断、治療、または専門的な栄養指導を提供するものではありません。持病のある方、食事制限が必要な方、妊娠・授乳中の方は、必ず医師や管理栄養士等の専門家にご相談ください。</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Eggy Pro サブスクリプション・買い切りプラン・自動更新・返金</h2>
+        <p>本アプリでは無料機能に加え、Apple App StoreまたはGoogle Playストア（RevenueCat経由）を通じた有料プラン <strong>Eggy Pro</strong>（月額プラン・年額プラン・買い切り永久プラン）を提供しています。</p>
+        <ul>
+          <li><strong>請求と自動更新:</strong> 購入確定時にご利用のストアアカウントへ課金されます。月額および年額サブスクリプションは、現在の利用期間終了の<strong>24時間前まで</strong>に解約しない限り自動的に更新されます。</li>
+          <li><strong>管理および解約:</strong> 端末のストアアカウント設定（App Storeのサブスクリプション管理、またはGoogle Playの定期購入）からいつでも確認・解約できます。<strong>端末から本アプリを削除しただけではサブスクリプションは解約されません。</strong></li>
+          <li><strong>無料トライアル:</strong> 無料トライアルが提供される場合、有料サブスクリプションを購入した時点で未使用のトライアル期間は失効する場合があります。</li>
+          <li><strong>返金および購入の復元:</strong> 決済および返金は各プラットフォーム（Apple / Google Play）の規約に従って処理されます。機種変更や再インストール時は、設定画面または購入画面の<strong>「購入を復元」</strong>ボタンから権利を復元できます。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. ローカルデータ保存と任意クラウドバックアップ</h2>
+        <p>Eggyは会員登録や中央サーバーへのアカウント作成を必要とせず、摂取記録や育成データは原則として端末内のローカルSQLiteデータベースに保存されます。</p>
+        <ul>
+          <li><strong>任意のバックアップ機能:</strong> 設定画面からGoogle Drive（Androidの非公開AppData領域）、iCloud（iOS）、またはJSON/CSVファイルへのエクスポートを任意で利用できます。</li>
+          <li><strong>データ管理と上書き:</strong> アプリ削除や端末初期化の前にバックアップを取得することは利用者の責任となります。バックアップから復元を実行すると、端末内の既存ローカルデータは上書きされます。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. 利用許諾および禁止事項</h2>
+        <p>開発者は利用者に対し、個人的かつ非商業的な目的に限り、本アプリをインストールおよび利用する非独占的・譲渡不可の使用権を許諾します。</p>
+        <ul>
+          <li>アプリ内で作成した自身のDNA認定カードをSNS等で個人利用として共有することは可能です。</li>
+          <li>本アプリのリバースエンジニアリング、逆コンパイル、改変、Pro判定の回避・不正解除、キャラクター画像・アセット・ソースコードの無断複製や再配布は禁止します。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. 知的財産権</h2>
+        <p>Eggyの名称、ロゴ、キャラクター、イラスト、UIデザイン、ソースコードおよび関連資料に関する著作権・商標権その他一切の知的財産権は、開発者（Annguk）または正当な権利者に帰属します。</p>
+      </section>
+
+      <section class="card">
+        <h2>7. サービスの変更および免責</h2>
+        <p>本アプリは「現状有姿（AS IS）」で提供されます。開発者は品質改善や運営上の理由により、機能、プリセット、キャラクター内容または提供形態を変更・終了することがあります。</p>
+        <p>適用法令で認められる最大限の範囲において、開発者は本アプリの利用または利用不能、データ損失等から生じた間接損害・付随的損害について責任を負いません。ただし、消費者保護法等により免責が認められない場合は当該法令に従います。</p>
+      </section>
+
+      <section class="card">
+        <h2>8. 規約の変更</h2>
+        <p>開発者は必要に応じて本規約を改定することがあります。改定後は本ページ上部の施行日を更新して公開し、改定後も本アプリを継続利用された場合、変更後の規約に同意したものとみなされます。</p>
+      </section>
+
+      <section class="card">
+        <h2>9. プライバシーポリシーおよびお問い合わせ</h2>
+        <p>データの取り扱いについては <a class="privacy-inline-link" href="./privacy.html?lang=ja">プライバシーポリシー</a> をご確認ください。</p>
+        <p class="callout">本規約またはサポートに関するお問い合わせ: <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></p>
+      </section>
+    </article>
+
+    <!-- ==================== SPANISH ==================== -->
+    <article class="lang-section" data-lang="es" lang="es">
+      <section class="doc-hero">
+        <span class="doc-pill">Términos de uso de Eggy (EULA)</span>
+        <h1>Términos de uso</h1>
+        <p class="doc-meta">Fecha de entrada en vigor: 17 de diciembre de 2026 · ID de app: com.annguk.eggy</p>
+        <p class="doc-lead">
+          Estos Términos de uso (“Términos”) regulan el acceso y uso de la aplicación de seguimiento de proteínas <strong>Eggy</strong> (“App”). Al instalar o utilizar la App, aceptas estos Términos.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. Aceptación de los Términos y descripción del servicio</h2>
+        <p>Eggy es una aplicación personal de hábitos que te permite registrar tu ingesta diaria de proteínas y cuidar a tu compañero Eggy, Mi Sala y tu colección DNA.</p>
+        <p>Si no estás de acuerdo con estos Términos, deja de utilizar la App y desinstálala de tu dispositivo.</p>
+      </section>
+
+      <section class="card">
+        <h2>2. Aviso de salud y nutrición</h2>
+        <p>Las metas diarias recomendadas de proteína, los valores predefinidos, el progreso de evolución y las estadísticas de la App son <strong>estimaciones informativas</strong> destinadas únicamente al seguimiento personal de hábitos.</p>
+        <p>Eggy no ofrece asesoramiento médico, diagnóstico, tratamiento ni orientación nutricional profesional. Consulta con un médico o nutricionista cualificado si tienes condiciones médicas o restricciones dietéticas.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Suscripciones Eggy Pro, compra vitalicia, renovación automática y reembolsos</h2>
+        <p>Además de las funciones gratuitas, Eggy ofrece acceso de pago opcional a <strong>Eggy Pro</strong> (plan mensual, plan anual y compra vitalicia única) procesado a través de Apple App Store o Google Play Store mediante RevenueCat.</p>
+        <ul>
+          <li><strong>Cobro y renovación automática:</strong> El pago se cargará a tu cuenta de la tienda al confirmar la compra. Las suscripciones mensuales y anuales se renuevan automáticamente salvo que se cancelen al menos <strong>24 horas antes</strong> de finalizar el período vigente.</li>
+          <li><strong>Gestión y cancelación:</strong> Puedes gestionar o cancelar tu suscripción en cualquier momento desde los ajustes de tu cuenta de Apple App Store o Google Play. <strong>Eliminar la App del dispositivo no cancela la suscripción.</strong></li>
+          <li><strong>Pruebas gratuitas:</strong> Si se ofrece un período de prueba gratuito, cualquier parte no utilizada podrá perderse al adquirir una suscripción de pago.</li>
+          <li><strong>Reembolsos y restaurar compras:</strong> Los reembolsos son gestionados exclusivamente por Apple o Google Play conforme a sus políticas oficiales. Si cambias de dispositivo o reinstalas la App, utiliza el botón <strong>Restaurar compras</strong> en Ajustes o en la pantalla de suscripción.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Almacenamiento local y copia de seguridad en la nube opcional</h2>
+        <p>Eggy no exige crear una cuenta en servidores propios. Tus registros y datos de compañero se almacenan principalmente de forma local en una base de datos SQLite en tu dispositivo.</p>
+        <ul>
+          <li><strong>Copias de seguridad opcionales:</strong> Puedes realizar copias de seguridad de forma voluntaria mediante Google Drive (carpeta oculta AppData en Android), iCloud (en iOS) o exportando archivos JSON/CSV.</li>
+          <li><strong>Responsabilidad y sobrescritura:</strong> Es tu responsabilidad conservar una copia antes de desinstalar la App o restablecer el dispositivo. Restaurar una copia de seguridad sobrescribirá los datos locales actuales.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Licencia y uso aceptable</h2>
+        <p>Te concedemos una licencia limitada, no exclusiva, intransferible y revocable para descargar y usar la App con fines personales y no comerciales.</p>
+        <ul>
+          <li>Puedes compartir tus tarjetas de certificado Eggy DNA generadas en la App para uso personal.</li>
+          <li>Queda prohibido realizar ingeniería inversa, descompilar o modificar la App, eludir las comprobaciones de suscripción o copiar, revender o redistribuir las ilustraciones, personajes, recursos o código fuente de Eggy.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Propiedad intelectual</h2>
+        <p>Todos los derechos sobre Eggy, incluidos su nombre, marcas, personajes, ilustraciones, interfaz y código fuente, pertenecen al desarrollador (Annguk) o a sus licenciantes.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Cambios en el servicio y limitación de responsabilidad</h2>
+        <p>La App se proporciona “TAL CUAL” y “SEGÚN DISPONIBILIDAD”. Podemos actualizar, modificar o suspender funciones, preajustes o planes en cualquier momento.</p>
+        <p>En la máxima medida permitida por la ley aplicable, el desarrollador no será responsable por daños indirectos, incidentales, consecuentes o pérdida de datos derivados del uso de la App, sin perjuicio de los derechos irrenunciables previstos por la normativa de protección al consumidor.</p>
+      </section>
+
+      <section class="card">
+        <h2>8. Modificaciones de estos Términos</h2>
+        <p>Podemos actualizar estos Términos ocasionalmente actualizando la fecha de entrada en vigor en la parte superior. El uso continuado de la App tras los cambios implica la aceptación de los Términos revisados.</p>
+      </section>
+
+      <section class="card">
+        <h2>9. Política de privacidad y contacto</h2>
+        <p>Consulta nuestra <a class="privacy-inline-link" href="./privacy.html?lang=es">Política de privacidad</a> para conocer cómo se tratan los datos en la App.</p>
+        <p class="callout">Consultas sobre estos Términos o soporte de Eggy: <a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></p>
+      </section>
+    </article>
+
+    <!-- ==================== TRADITIONAL CHINESE ==================== -->
+    <article class="lang-section" data-lang="zh-TW" lang="zh-Hant">
+      <section class="doc-hero">
+        <span class="doc-pill">Eggy 使用條款 (EULA)</span>
+        <h1>Eggy 服務使用條款</h1>
+        <p class="doc-meta">生效日期：2026年12月17日 · 應用程式 ID：com.annguk.eggy</p>
+        <p class="doc-lead">
+          本使用條款（以下簡稱「本條款」）規範蛋白質習慣追蹤與夥伴養成應用程式 <strong>Eggy</strong>（以下簡稱「本 App」）之使用條件。安裝或使用本 App，即表示您同意受本條款約束。
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. 條款同意與服務說明</h2>
+        <p>Eggy 是一款個人習慣養成工具，協助您快速記錄每日蛋白質攝取量，並培養 Eggy 夥伴、我的房間與 DNA 圖鑑。</p>
+        <p>若您不同意本條款，請停止使用並從您的裝置移除本 App。</p>
+      </section>
+
+      <section class="card">
+        <h2>2. 健康與營養資訊免責聲明</h2>
+        <p>本 App 提供的每日建議蛋白質目標、預設餐點數值、進化進度與統計數據，僅供日常習慣管理之<strong>參考估計</strong>。</p>
+        <p>Eggy 不提供醫療診斷、治療或專業營養諮詢。若您有特殊疾病、飲食限制或處於懷孕與哺乳期間，請務必諮詢醫師或註冊營養師等專業人員。</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Eggy Pro 訂閱、終身買斷、自動續訂與退款</h2>
+        <p>除免費功能外，Eggy 亦透過 Apple App Store 或 Google Play 商店（整合 RevenueCat 服務）提供付費方案 <strong>Eggy Pro</strong>（月訂閱、年訂閱及終身買斷方案）。</p>
+        <ul>
+          <li><strong>扣款與自動續訂：</strong>確認購買後，費用將自您的商店帳號扣款。月訂閱與年訂閱若未於當期結束前至少 <strong>24 小時</strong>取消，將會自動續訂並扣款。</li>
+          <li><strong>管理與取消訂閱：</strong>您可隨時前往 Apple App Store 訂閱管理或 Google Play 定期付款設定中查看或取消訂閱。<strong>僅從裝置刪除本 App 並不會取消訂閱。</strong></li>
+          <li><strong>免費試用：</strong>若方案包含免費試用期，購買付費訂閱後，未使用的免費試用天數可能會立即失效。</li>
+          <li><strong>退款與恢復購買：</strong>所有付款與退款均依 Apple 或 Google Play 的商店政策處理。更換裝置或重新安裝後，可至設定頁或購買頁點選<strong>「恢復購買」</strong>以同步原有資格。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. 本機資料儲存與選擇性雲端備份</h2>
+        <p>Eggy 無須註冊開發者伺服器帳號，您的飲食紀錄與角色資料預設儲存於裝置本機的 SQLite 資料庫中。</p>
+        <ul>
+          <li><strong>選擇性備份：</strong>您可自行選擇透過 Android Google Drive（隱藏 AppData 資料夾）、iOS iCloud 或匯出 JSON/CSV 檔案進行備份。</li>
+          <li><strong>備份責任與覆寫規則：</strong>移除 App 或重置裝置前請自行妥善備份；執行備份還原時，裝置上目前的本機資料將會被備份內容覆寫。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. 授權範圍與合理使用</h2>
+        <p>開發者授予您有限、非專屬、不可轉讓且可撤銷之授權，僅供個人及非商業用途下載與使用本 App。</p>
+        <ul>
+          <li>您可以於個人社群平台分享本 App 產生的 Eggy DNA 認證卡。</li>
+          <li>禁止對本 App 進行逆向工程、反編譯、修改、繞過付費或 Pro 權限驗證，亦不得未經授權複製、轉售或散佈角色美術素材與程式碼。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. 智慧財產權</h2>
+        <p>Eggy 之名稱、商標、角色設計、插畫、介面與程式碼等一切相關智慧財產權，均歸開發者（Annguk）或合法授權人所有。</p>
+      </section>
+
+      <section class="card">
+        <h2>7. 服務變更與責任限制</h2>
+        <p>本 App 依「現況（AS IS）」及「現有可用狀態（AS AVAILABLE）」提供。開發者得因應維護或營運需求調整、更新或終止部分功能、預設內容或方案。</p>
+        <p>在適用法律允許之最大範圍內，開發者不對因使用或無法使用本 App、或資料遺失所引起之間接、附帶或衍生性損害承擔責任；惟依法不得免除之消費者權益保障不在此限。</p>
+      </section>
+
+      <section class="card">
+        <h2>8. 條款修訂</h2>
+        <p>我們得適時修訂本條款，並於本頁上方更新生效日期。條款更新後若您繼續使用本 App，即視為同意修訂後的條款。</p>
+      </section>
+
+      <section class="card">
+        <h2>9. 隱私權政策與聯絡方式</h2>
+        <p>關於資料處理詳情，請參閱我們的 <a class="privacy-inline-link" href="./privacy.html?lang=zh-TW">隱私權政策</a>。</p>
+        <p class="callout">條款諮詢或 Eggy 支援聯絡信箱：<a href="mailto:koreablaster@gmail.com">koreablaster@gmail.com</a></p>
+      </section>
+    </article>
+
+    <footer class="site-footer">
+      <span>© 2026 Eggy (Annguk). All rights reserved.</span>
+      <span id="context-pill" class="meta-pill"></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var SUPPORTED = ['ko', 'en', 'ja', 'es', 'zh-TW'];
+      var UI_COPY = {
+        ko: {
+          title: 'Eggy — 이용약관 (EULA)',
+          home: '홈',
+          privacy: '개인정보처리방침',
+          htmlLang: 'ko'
+        },
+        en: {
+          title: 'Eggy — Terms of Use (EULA)',
+          home: 'Home',
+          privacy: 'Privacy Policy',
+          htmlLang: 'en'
+        },
+        ja: {
+          title: 'Eggy — 利用規約 (EULA)',
+          home: 'ホーム',
+          privacy: 'プライバシーポリシー',
+          htmlLang: 'ja'
+        },
+        es: {
+          title: 'Eggy — Términos de uso (EULA)',
+          home: 'Inicio',
+          privacy: 'Privacidad',
+          htmlLang: 'es'
+        },
+        'zh-TW': {
+          title: 'Eggy — 使用條款 (EULA)',
+          home: '首頁',
+          privacy: '隱私權政策',
+          htmlLang: 'zh-Hant'
+        }
+      };
+
+      function normalizeLang(raw) {
+        if (!raw) return null;
+        var v = String(raw).trim().toLowerCase();
+        if (!v) return null;
+        if (v === 'ko' || v.indexOf('ko-') === 0) return 'ko';
+        if (v === 'ja' || v.indexOf('ja-') === 0) return 'ja';
+        if (v === 'es' || v.indexOf('es-') === 0) return 'es';
+        if (v === 'zh-tw' || v === 'zh-hant' || v.indexOf('zh-hant') === 0 || v.indexOf('zh') === 0) {
+          return 'zh-TW';
+        }
+        if (v === 'en' || v.indexOf('en-') === 0) return 'en';
+        return null;
+      }
+
+      function sanitizeToken(raw) {
+        if (!raw) return '';
+        var s = String(raw).trim();
+        return /^[a-zA-Z0-9._-]{1,24}$/.test(s) ? s : '';
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var safePlatform = sanitizeToken(params.get('platform'));
+      var safeVersion = sanitizeToken(params.get('v'));
+
+      var initialLang =
+        normalizeLang(params.get('lang')) ||
+        normalizeLang(navigator.language) ||
+        'en';
+
+      if (SUPPORTED.indexOf(initialLang) === -1) {
+        initialLang = 'en';
+      }
+
+      function buildRelativeUrl(path, lang) {
+        var next = new URLSearchParams();
+        next.set('lang', lang);
+        if (safePlatform) next.set('platform', safePlatform);
+        if (safeVersion) next.set('v', safeVersion);
+        return path + '?' + next.toString();
+      }
+
+      function applyLanguage(lang, updateHistory) {
+        var copy = UI_COPY[lang] || UI_COPY.en;
+        document.documentElement.lang = copy.htmlLang;
+        document.title = copy.title;
+
+        var sections = document.querySelectorAll('.lang-section');
+        for (var i = 0; i < sections.length; i++) {
+          var sec = sections[i];
+          var isMatch = sec.getAttribute('data-lang') === lang;
+          if (isMatch) {
+            sec.classList.add('active');
+          } else {
+            sec.classList.remove('active');
+          }
+        }
+
+        var buttons = document.querySelectorAll('[data-lang-btn]');
+        for (var j = 0; j < buttons.length; j++) {
+          var btn = buttons[j];
+          var active = btn.getAttribute('data-lang-btn') === lang;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+
+        var homeBrand = document.getElementById('nav-home-brand');
+        var homeLink = document.getElementById('nav-home-link');
+        var privacyLink = document.getElementById('nav-privacy-link');
+        var homeHref = buildRelativeUrl('./index.html', lang);
+        var privacyHref = buildRelativeUrl('./privacy.html', lang);
+
+        if (homeBrand) homeBrand.setAttribute('href', homeHref);
+        if (homeLink) {
+          homeLink.textContent = copy.home;
+          homeLink.setAttribute('href', homeHref);
+        }
+        if (privacyLink) {
+          privacyLink.textContent = copy.privacy;
+          privacyLink.setAttribute('href', privacyHref);
+        }
+
+        var inlinePrivacy = document.querySelectorAll('.privacy-inline-link');
+        for (var k = 0; k < inlinePrivacy.length; k++) {
+          inlinePrivacy[k].setAttribute('href', privacyHref);
+        }
+
+        if (updateHistory && window.history && typeof window.history.replaceState === 'function') {
+          window.history.replaceState(null, '', buildRelativeUrl(window.location.pathname, lang));
+        }
+      }
+
+      var pill = document.getElementById('context-pill');
+      if (pill && (safePlatform || safeVersion)) {
+        var parts = [];
+        if (safeVersion) parts.push('Eggy v' + safeVersion);
+        if (safePlatform) parts.push(safePlatform);
+        pill.textContent = parts.join(' · ');
+        pill.classList.add('visible');
+      }
+
+      var langButtons = document.querySelectorAll('[data-lang-btn]');
+      for (var m = 0; m < langButtons.length; m++) {
+        langButtons[m].addEventListener('click', function () {
+          var targetLang = this.getAttribute('data-lang-btn');
+          if (SUPPORTED.indexOf(targetLang) !== -1) {
+            applyLanguage(targetLang, true);
+          }
+        });
+      }
+
+      applyLanguage(initialLang, false);
+    })();
+  </script>
+</body>
+</html>
